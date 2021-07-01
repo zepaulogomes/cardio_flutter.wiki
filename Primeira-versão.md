@@ -21,5 +21,6 @@
 | *Orientações sobre a IC* | *Detalhe de orientação da IC* |
 
 # Avaliação Heurística
-[Tarefas a serem executadas] (https://github.com/josepmg/cardio_flutter/blob/master/documentacao/forms/Avaliac%CC%A7a%CC%83o%20Heuri%CC%81stica%20%E2%80%93%20Meu%20Card.io.pdf)
+[Tarefas a serem executadas](https://github.com/josepmg/cardio_flutter/blob/master/documentacao/forms/Avaliac%CC%A7a%CC%83o%20Heuri%CC%81stica%20%E2%80%93%20Meu%20Card.io.pdf)
+
 [Formulário de avaliação Heurística](https://github.com/josepmg/cardio_flutter/blob/master/documentacao/forms/heuristicsEvaluationForm.pdf)
