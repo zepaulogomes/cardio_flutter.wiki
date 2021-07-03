@@ -1,5 +1,6 @@
-# Prints
+Nesta seção, serão mostradas as telas da segunda versão do app e a avaliação realizada.
 
+# Telas
 | <img src='https://github.com/josepmg/cardio_flutter/blob/master/documentacao/prints/v2/appointmentDoAction.png' alt='Informar comparecimento em consulta' width="200"/> | <img src='https://github.com/josepmg/cardio_flutter/blob/master/documentacao/prints/v2/appointmentHistoryDetail.png' alt='Detalhes de uma consulta' width="200"/>| <img src='https://github.com/josepmg/cardio_flutter/blob/master/documentacao/prints/v2/biometricsDoAction.png' alt='Inserção de dados biométricos' width="200"/> | <img src='https://github.com/josepmg/cardio_flutter/blob/master/documentacao/prints/v2/biometricsHistory.png' alt='Histórico de dados biométricos' width="200"/>| <img src='https://github.com/josepmg/cardio_flutter/blob/master/documentacao/prints/v2/biometricsHistoryDetails.png' alt='Detalhes de dados biométricos' width="200"/>| 
 |:--:|:--:|:--:|:--:|:--:|
 | *Registrar comparecimento em consulta* | *Detalhes de uma consulta* | *Registro de dados biométricos* | *Histórico de dados biométricos* | *Detalhes de dados biométricos* |
@@ -17,9 +18,12 @@
 | *Registro de medicação consumida* | *Histórico de medicação consumida* | *Detalhe de medicação recomendada* | *Orientações sobre a IC* | *Detalhe de orientação da IC* |
 
 # Avaliação de usabilidade
+
+Esta avaliação foi um teste de usabilidade e foi dividido em três etapas principais, como mostra a figura abaixo.
+
 ![Linha do tempo](https://github.com/josepmg/cardio_flutter/blob/master/documentacao/linhaDoTempo2.png)
 
-## Artefatos utilizados
+Cada um dos artefatos utilizados estão disponíveis abaixo.
 * [Vídeo de sensibilização](https://www.youtube.com/watch?v=8PQFMw3d0Sg)
 * [TCLE](https://github.com/josepmg/cardio_flutter/blob/master/documentacao/forms/01_TCLE.pdf)
 * [Pesquisa de dados demográficos](https://github.com/josepmg/cardio_flutter/blob/master/documentacao/forms/02_userProfileForm.pdf)
