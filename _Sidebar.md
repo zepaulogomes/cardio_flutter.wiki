@@ -1,5 +1,4 @@
 - [Home](https://github.com/josepmg/cardio_flutter/wiki)
-    - [TCC](https://github.com/josepmg/cardio_flutter/wiki#tcc)
 - Versões
     - [Primeira versão](https://github.com/josepmg/cardio_flutter/wiki/Primeira-vers%C3%A3o)
     - [Segunda versão](https://github.com/josepmg/cardio_flutter/wiki/Segunda-vers%C3%A3o)
