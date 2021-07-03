@@ -1,7 +1,7 @@
 Repositório contendo o Trabalho de Conclusão de Curso apresentado ao curso de [Bacharelado em Sistemas de Informação](http://www.ic.uff.br/index.php/pt/informacoes-gerais-sistemas-de-informacao) da
 [Universidade Federal Fluminense](http://www.uff.br/) como requisito parcial para conclusão do curso dos alunos [Artur Ladeira Andrade](https://github.com/arturladeira) e [José Paulo de Mello Gomes](https://github.com/josepmg).
 
-## O projeto
+## TCC
 
 Insuficiência Cardíaca (IC)  e a condição na qual o coração não  e capaz de bombear sangue para as demais regiões do corpo de forma adequada. Em 2015, aproximadamente 2.8 milhões de brasileiros, o que correspondia a 2% da população, foram diagnosticados com insuficiência cardíaca, sendo o grupo majoritário de pessoas com mais de 65 anos de idade.
 
@@ -13,3 +13,8 @@ paciente durante o período entre consultas.
 
 O presente trabalho investiga a adoção das recomendações de usabilidade de aplicativos móveis focados em usuários idosos e avalia os resultados empiricamente. A metodologia de pesquisa seguiu o paradigma qualitativo e interpretativo que investiga uma questão de pesquisa em profundidade. Os resultados contribuem tanto para a comunidade acadêmica quanto para os desenvolvedores que buscam entender melhor sobre a usabilidade de aplicativos voltados para idosos, com um estudo aprofundado e prático, e reflexões em cima do mesmo.
 
+### Links importantes
+- [Defesa do TCC](https://youtu.be/mA7ff-TJaPs)
+- [Artigo](https://github.com/josepmg/cardio_flutter/blob/master/documentacao/tcc/%5BArtigo%5D%20CARD.IO%20-%20Um%20Estudo%20Sobre%20Usabilidade%20de%20Aplicativos%20M%C3%B3veis%20para%20Idosos.pdf)
+- [Slides da apresentação](https://github.com/josepmg/cardio_flutter/blob/master/documentacao/tcc/%5BApresenta%C3%A7%C3%A3o%5D%20CARD.IO%20-%20Um%20Estudo%20Sobre%20Usabilidade%20de%20Aplicativos%20M%C3%B3veis%20para%20Idosos.pdf)
+- [Repositório do código](https://github.com/josepmg/cardio_flutter)
