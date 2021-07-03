@@ -1,5 +1,3 @@
-# CARD.IO - Um Estudo Sobre Usabilidade de Aplicativos Móveis para Idosos
-
 Repositório contendo o Trabalho de Conclusão de Curso apresentado ao curso de [Bacharelado em Sistemas de Informação](http://www.ic.uff.br/index.php/pt/informacoes-gerais-sistemas-de-informacao) da
 [Universidade Federal Fluminense](http://www.uff.br/) como requisito parcial para conclusão do curso dos alunos [Artur Ladeira Andrade](https://github.com/arturladeira) e [José Paulo de Mello Gomes](https://github.com/josepmg).
 
